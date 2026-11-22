@@ -1,0 +1,22 @@
+### Lee Marshall
+
+I run AI agents as a research team: many long-running agents on one machine, each result checked by
+independent verifiers, formal proofs where possible, negative results kept.
+
+**Mathematics** (computer-assisted, certificates and checkers included: [ai-math-results](https://github.com/LeeMarshall1113/ai-math-results))
+- **Collatz m-cycles:** every nontrivial Collatz cycle has at least 112 local minima; Lean 4, kernel-checked. *Reviewed by a domain expert.* [repo](https://github.com/LeeMarshall1113/collatz-m-cycles) · [DOI](https://doi.org/10.5281/zenodo.23748154)
+- **Agaev–Chebotarev polygon conjecture, n = 4:** Λ₄ = S₄, an independent proof with exact certificates (D. Z. Liu gave the first). *Reviewed by a domain expert.* [result](https://github.com/LeeMarshall1113/ai-math-results/tree/main/results/polygon-n4)
+- **Hadwiger covering in ℝ³:** every convex body is covered by 13 smaller homothetic copies; exact LP certificate, reduction in Lean 4. [repo](https://github.com/LeeMarshall1113/hadwiger-h3)
+- **PG(3,9):** no set of type (2,5) with respect to lines. [repo](https://github.com/LeeMarshall1113/pg39-type25)
+- **Heptagon packing:** density bound at the Kuperberg double-lattice value (claimed, not yet formally verified). [repo](https://github.com/LeeMarshall1113/heptagon-packing)
+
+**Machine learning research**
+- [weight-space-lab](https://github.com/LeeMarshall1113/weight-space-lab): LLMs writing, reading and editing neural-network weights, with machine-checked proofs.
+- [jetspace-scaffold-rsi](https://github.com/LeeMarshall1113/jetspace-scaffold-rsi): does a self-improving agent scaffold create capability or only recover engineering slack? Tested on ARC-AGI-3.
+
+**Competitions**
+- ARC Prize 2026 (ARC-AGI-3, Kaggle): bronze medal
+- PRC Data Challenge 2026 (taxi-out time, 10 European airports): 6th in the final ranking, 2nd of 237 on the public leaderboard · [code](https://github.com/LeeMarshall1113/prc2026-taxiout-jolly-lobster)
+- Hackathon winner: [Sora2Detector](https://github.com/LeeMarshall1113/Sora2Detector), AI-generated video detection
+
+**Earlier:** [METIL_Open](https://github.com/LeeMarshall1113/METIL_Open), open-source RAG for AI ground truth, built in the METIL QuickStart winternship; [ARGUS](https://github.com/LeeMarshall1113/ARGUS), AI-media forensics with calibrated error rates.
