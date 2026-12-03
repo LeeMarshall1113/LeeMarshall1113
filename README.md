@@ -4,7 +4,10 @@ I run AI agents as a research team: many long-running agents on one machine, eac
 independent verifiers, formal proofs where possible, negative results kept.
 
 **New (December 2026)**
-- **Invariant subspace problem on L^p:** a single operator on L^p[0,1] with no non-trivial closed invariant subspace for every 1 < p < ∞, the first such operator on a reflexive Banach space. It adapts the ℓ² construction of Claude (Anthropic, 2 Dec 2026). AI-assisted; three independent hostile referee reads; not yet peer reviewed. [repo](https://github.com/LeeMarshall1113/isp-lp-reflexive)
+- **Invariant subspace problem on L^p:** one operator that has no non-trivial closed invariant subspace on every L^p[0,1], 1 < p < ∞, and on every separable rearrangement-invariant space (including L^1, Lorentz and Orlicz spaces), with a version on [0,∞). It adapts the ℓ² construction of Claude (Anthropic, 2 Dec 2026). AI-assisted; independent hostile referee reads; not yet peer reviewed. [repo](https://github.com/LeeMarshall1113/isp-lp-reflexive)
+  - Companion notes: [transfer](https://github.com/LeeMarshall1113/isp-l2-transfer) (every separable space with a complemented ℓ² carries a transitive operator) · [noncommutative L^p](https://github.com/LeeMarshall1113/isp-noncommutative-lp) (the hyperfinite II_∞ factor and Schatten-valued L^p)
+- **Affine orbit collapse:** a negative answer to a question of Frick (2017) and Blagojević–Frick–Sadovek (2026): for every r divisible by 6, 10 or 14 there is an affine map from a join of cycles that collapses no Z/r-orbit. Exact verification scripts included. [repo](https://github.com/LeeMarshall1113/affine-orbit-collapse)
+- **Graphs with no triangles or 4-cycles:** raises the lower-bound constant for ex(n, {C3, C4}) from 1.0000452 to 1.0000968 (Erdős problem #573), building on Howe, Huffman, Kohlmeyer and Kruer; full girth check included. [repo](https://github.com/LeeMarshall1113/c3c4-free-bound)
 - **Zero density for quadratic twists** of a fixed dihedral form over a real quadratic field: a short note. [repo](https://github.com/LeeMarshall1113/zero-density-quadratic-twists)
 
 **Number theory**
