@@ -8,10 +8,11 @@ independent verifiers, formal proofs where possible, negative results kept.
   - Companion notes: [transfer](https://github.com/LeeMarshall1113/isp-l2-transfer) (every separable space with a complemented ℓ² carries a transitive operator) · [noncommutative L^p](https://github.com/LeeMarshall1113/isp-noncommutative-lp) (the hyperfinite II_∞ factor and Schatten-valued L^p)
 - **Affine orbit collapse:** a negative answer to a question of Frick (2017) and Blagojević–Frick–Sadovek (2026): for every r divisible by 6, 10 or 14 there is an affine map from a join of cycles that collapses no Z/r-orbit. Exact verification scripts included. [repo](https://github.com/LeeMarshall1113/affine-orbit-collapse)
 - **Graphs with no triangles or 4-cycles:** raises the lower-bound constant for ex(n, {C3, C4}) from 1.0000452 to 1.0000968 (Erdős problem #573), building on Howe, Huffman, Kohlmeyer and Kruer; full girth check included. [repo](https://github.com/LeeMarshall1113/c3c4-free-bound)
+- **Borel graphs and Hedetniemi's conjecture:** for every finite n ≥ 3, Borel graphs whose Borel chromatic numbers are (ℵ₀, n+1, n) for G, H and G × H, extending J. He's n = 3 example (arXiv:2612.03444); impossible for ordinary chromatic numbers by Hajnal's theorem. [repo](https://github.com/LeeMarshall1113/borel-hedetniemi)
 - **Zero density for quadratic twists** of a fixed dihedral form over a real quadratic field: a short note. [repo](https://github.com/LeeMarshall1113/zero-density-quadratic-twists)
 
 **Number theory**
-- **GRH for Hecke L-functions of real quadratic fields:** extends Alpöge's method, giving a conditional reduction written out on paper. Not yet checked in Lean or by a human referee. [repo](https://github.com/LeeMarshall1113/grh-hecke-real-quadratic)
+- **GRH for Hecke L-functions of real quadratic fields:** extends Alpöge's method, giving a conditional reduction written out on paper. Not yet checked in Lean or by a human referee. Since generalised by AxiomMath (Lean, all totally real fields) and B. Liu (arXiv:2612.00545); see the repo's Related work. [repo](https://github.com/LeeMarshall1113/grh-hecke-real-quadratic)
 
 **Mathematics** (computer-assisted, certificates and checkers included: [ai-math-results](https://github.com/LeeMarshall1113/ai-math-results))
 - **Collatz m-cycles:** every nontrivial Collatz cycle has at least 112 local minima; Lean 4, kernel-checked. *Reviewed by a domain expert.* [repo](https://github.com/LeeMarshall1113/collatz-m-cycles) · [DOI](https://doi.org/10.5281/zenodo.23748154)
