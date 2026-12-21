@@ -15,6 +15,7 @@ independent verifiers, formal proofs where possible, negative results kept.
 #### More results
 
 **New (December 2026)**
+- **Three-element selection networks:** selecting the three largest of n keys requires at least 2n-6+floor(log2 n) comparisons for n >= 5, within one comparison of Yao's upper bound, with equality at n = 2^j, 2^j+1, 2^j+2 for j >= 3. Computer-assisted checks included; not yet peer reviewed. [DOI](https://doi.org/10.5281/zenodo.25500097) and [results](https://github.com/LeeMarshall1113/ai-math-results#new-december-2026-a-last-merger-bound-for-three-element-selection-networks)
 - **Affine orbit collapse:** a negative answer to a question of Frick (2017) and Blagojević–Frick–Sadovek (2026): for every r divisible by 6, 10 or 14 there is an affine map from a join of cycles that collapses no Z/r-orbit. Exact verification scripts included. [repo](https://github.com/LeeMarshall1113/affine-orbit-collapse)
 - **Graphs with no triangles or 4-cycles:** raises the lower-bound constant for ex(n, {C3, C4}) from 1.0000452 to 1.0000968 (Erdős problem #573), building on Howe, Huffman, Kohlmeyer and Kruer; full girth check included. [repo](https://github.com/LeeMarshall1113/c3c4-free-bound)
 - **Borel graphs and Hedetniemi's conjecture:** for every finite n ≥ 3, Borel graphs whose Borel chromatic numbers are (ℵ₀, n+1, n) for G, H and G × H, extending J. He's n = 3 example (arXiv:2612.03444); impossible for ordinary chromatic numbers by Hajnal's theorem. [repo](https://github.com/LeeMarshall1113/borel-hedetniemi)
