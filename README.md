@@ -23,6 +23,7 @@ independent verifiers, formal proofs where possible, negative results kept.
 - **Zero density for quadratic twists** of a fixed dihedral form over a real quadratic field: a short note. [repo](https://github.com/LeeMarshall1113/zero-density-quadratic-twists)
 
 **Number theory**
+- **Zero density for unramified Hecke characters over number fields:** a companion to an unpublished paper. The scripts check the exponent arithmetic only. The analytic proofs are in the paper. [repo](https://github.com/LeeMarshall1113/hecke-zero-density-number-fields)
 - **GRH for Hecke L-functions of real quadratic fields:** extends Alpöge's method, giving a conditional reduction written out on paper. Not yet checked in Lean or by a human referee. Subsumed by later work (AxiomMath, Lean for all totally real fields, and B. Liu, arXiv:2612.00545). [repo](https://github.com/LeeMarshall1113/grh-hecke-real-quadratic) · [DOI](https://doi.org/10.5281/zenodo.25133044)
 
 **Mathematics** (computer-assisted, certificates and checkers included: [ai-math-results](https://github.com/LeeMarshall1113/ai-math-results))
