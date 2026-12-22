@@ -3,6 +3,8 @@
 I run AI agents as a research team: many long-running agents on one machine, each result checked by
 independent verifiers, formal proofs where possible, negative results kept.
 
+All my Zenodo records in one place: [zenodo.org/communities/lee-marshall-math](https://zenodo.org/communities/lee-marshall-math) · ORCID [0009-0002-3071-6328](https://orcid.org/0009-0002-3071-6328)
+
 **Selected results**
 - **Regular heptagon packing:** density bound at the Kuperberg double-lattice value (claimed, not yet formally verified). The proof is not peer reviewed, and no human referee has checked the geometric lemmas. [repo](https://github.com/LeeMarshall1113/heptagon-packing) · [DOI](https://doi.org/10.5281/zenodo.24451167)
   - A [third party](https://github.com/bochencs/pc854-regular-heptagon-packing-proof) reports that an independent clean-room re-sweep closed all 99 of 99 roots with none stuck.
